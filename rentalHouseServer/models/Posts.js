@@ -1,0 +1,58 @@
+
+const mongoose=require('mongoose');
+const postsSchema= new mongoose.Schema({
+    title:{
+        type:String,
+        required:true
+    },
+    property_type:{
+        type:String,
+        required:true
+    },
+    listing_type:{
+        type:String,
+        required:true
+    },
+    price:{
+        type:String,
+        required:true 
+    },
+    bedroom:{
+        type:String,
+        required:true
+    },
+    bath:{
+        type:String,
+        required:true
+    },
+    area:{
+        type:String,
+        required:true
+    },
+    address:{
+        type:String,
+        required:true
+    },
+    description:{
+        type:String,
+        required:true
+    },
+    image:{
+        type:String,
+        required:true
+    },
+    created_date:{
+        type:Date,
+        required:true
+    },
+    created_by:{
+        type:Number,
+        required:true
+    },
+    status:{
+        type:String,
+        required:true
+    },
+});
+
+module.exports=mongoose.model('posts',postsSchema);

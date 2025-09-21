@@ -1,0 +1,22 @@
+# Node dependencies
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Next.js build
+/.next
+/out
+
+# Build folders
+backend/build
+frontend/build
+dist
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Misc
+.DS_Store
