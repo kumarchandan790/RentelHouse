@@ -22,15 +22,15 @@ Built with **React.js (frontend)**, **Node.js (backend)**, and **MongoDB (databa
 
 ---
 
+## Author
+Chandan Kumar
+
+---
+
 ## 🚀 Getting Started
 
 ### 1️⃣ Clone the Repository
 ```bash
 git clone https://github.com/kumarchandan790/RentelHouse.git
 cd RentelHouse
-
----
-
-## Author
-Chandan Kumar
 
